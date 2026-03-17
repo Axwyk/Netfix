@@ -121,7 +121,7 @@ const movies =[
 ];
 
 
-// 1. Interfaz de Datos
+// 1. 
 interface Movie {
   id: string;
   nombre: string;
